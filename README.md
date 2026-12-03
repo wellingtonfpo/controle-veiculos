@@ -24,6 +24,9 @@ No terminal do Windows, se os acentos aparecerem errados, o problema é a codifi
 | Scanner | `Entrada` |
 | Associação 1 para N | `Motorista` possui vários `Veiculo` |
 
+
+![diagrama.png](diagrama.png)
+
 ## Regras
 
 - Placa e número da CNH não podem se repetir.
